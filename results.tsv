@@ -1,0 +1,255 @@
+module	fault	property	kind	constants	distinct	exit
+Arrival	double	SumSet	mutant	N=3	-	12
+Arrival	dynamic	EqualSets	mutant	N=3	-	12
+Arrival	dynamic	SumSet	mutant	N=3	-	12
+Arrival	ok	ArrivalLegal	check	N=3	4312	0
+Arrival	ok	EqualSets	check	N=3	4312	0
+Arrival	ok	History	check	N=3	4312	0
+Arrival	ok	MajoritySafe	witness	N=2	-	12
+Arrival	ok	MajoritySafe	witness	N=3	-	12
+Arrival	ok	Primary	check	N=3	4312	0
+Arrival	ok	SumSet	check	N=3	4312	0
+Arrival	skip	History	mutant	N=3	-	12
+Ballot	late	Example	mutant	N=4	-	12
+Ballot	ok	Example	check	N=4	256	0
+Ballot	ok	NoLate	check	N=2	16	0
+Ballot	ok	NoLate	check	N=3	64	0
+Ballot	ok	NoLate	check	N=4	256	0
+Ballot	ok	NoLate	check	N=5	1024	0
+Ballot	ok	Stitch	check	N=3	64	0
+Ballot	ok	Stitch	check	N=4	256	0
+Ballot	ok	Stitch	check	N=5	1024	0
+Ballot	ok	Two	check	N=2	16	0
+Ballot	ok	Unique	check	N=2	16	0
+Ballot	ok	Unique	check	N=3	64	0
+Ballot	ok	Unique	check	N=4	256	0
+Ballot	ok	Unique	check	N=5	1024	0
+Central	cycle	NoCycle	mutant	Case="fixed"	-	12
+Central	early	CommitOrder	mutant	Case="sweep"	-	12
+Central	early	NoOverdraw	mutant	Case="fixed"	-	12
+Central	ok	CommitOrder	check	Case="fixed"	90	0
+Central	ok	CommitOrder	check	Case="read"	168	0
+Central	ok	CommitOrder	check	Case="sweep"	122	0
+Central	ok	Conserved	check	Case="fixed"	90	0
+Central	ok	Conserved	check	Case="read"	168	0
+Central	ok	Conserved	check	Case="sweep"	122	0
+Central	ok	NoCycle	check	Case="fixed"	90	0
+Central	ok	NoCycle	check	Case="read"	168	0
+Central	ok	NoCycle	check	Case="sweep"	122	0
+Central	ok	NoOverdraw	check	Case="fixed"	90	0
+Central	ok	NoOverdraw	check	Case="read"	168	0
+Central	ok	NoOverdraw	check	Case="sweep"	122	0
+Central	omit	CommitOrder	mutant	Case="read"	-	12
+Copies	cold	Survives	mutant	Mode="vote"	-	12
+Copies	ok	Both	check	Mode="disk"	45	0
+Copies	ok	Ready	check	Mode="disk"	45	0
+Copies	ok	Ready	check	Mode="primary"	49	0
+Copies	ok	Ready	check	Mode="vote"	49	0
+Copies	ok	Survives	check	Mode="disk"	45	0
+Copies	ok	Survives	check	Mode="primary"	49	0
+Copies	ok	Survives	check	Mode="vote"	49	0
+Copies	one	Both	mutant	Mode="disk"	-	12
+Copies	solo	Survives	mutant	Mode="primary"	-	12
+Copies	stale	Ready	mutant	Mode="primary"	-	12
+Copies	two	Survives	mutant	Mode="primary"	-	12
+Core	assign	Frame	mutant	-	-	12
+Core	cross	Groups	mutant	-	-	12
+Core	last	Bounds	mutant	-	-	12
+Core	missing	Sources	mutant	-	-	12
+Core	ok	AllDeclared	witness	-	-	12
+Core	ok	Bounds	check	-	518	0
+Core	ok	Frame	check	-	518	0
+Core	ok	Groups	check	-	518	0
+Core	ok	Semantics	check	-	518	0
+Core	ok	Sources	check	-	518	0
+Core	ok	SubmittedAll	witness	-	-	12
+Core	omitDebit	Bounds	mutant	-	-	12
+Core	perLeg	Semantics	mutant	-	-	12
+Core	prefix	Frame	mutant	-	-	12
+Core	sequential	Semantics	mutant	-	-	12
+Core	skipAlias	Semantics	mutant	-	-	12
+Core	torn	Groups	mutant	-	-	12
+Core	wrap	Groups	mutant	-	-	12
+Envelope	ok	Exact	check	-	5376	0
+Envelope	omitUpper	Exact	mutant	-	-	12
+Interval	hole	Publish	mutant	-	-	12
+Interval	hole	Withdraw	mutant	-	-	12
+Interval	mixed	Publish	mutant	-	-	12
+Interval	mixed	Withdraw	mutant	-	-	12
+Interval	ok	Publish	check	-	1664	0
+Interval	ok	Withdraw	check	-	1664	0
+Interval	outside	Publish	mutant	-	-	12
+Interval	outside	Withdraw	mutant	-	-	12
+Keys	evict	Once	mutant	-	-	12
+Keys	lookupFirst	Priority	mutant	-	-	12
+Keys	ok	Once	check	-	15	0
+Keys	ok	Priority	check	-	15	0
+Keys	ok	Sum	check	-	15	0
+Limits	first	Intersect	mutant	-	-	12
+Limits	identity	Intersect	mutant	-	-	12
+Limits	ok	Intersect	check	-	8	0
+Recovery	blind	Rows	mutant	Backend="jdbc"	-	12
+Recovery	fresh	AtMostOnce	mutant	Backend="jdbc"	-	12
+Recovery	fresh	AtMostOnce	mutant	Backend="qFree"	-	12
+Recovery	local	Frame	mutant	Backend="jdbc"	-	12
+Recovery	ok	AtMostOnce	check	Backend="jdbc"	100	0
+Recovery	ok	AtMostOnce	check	Backend="missingJ"	88	0
+Recovery	ok	AtMostOnce	check	Backend="missingQ"	126	0
+Recovery	ok	AtMostOnce	check	Backend="omitted"	109	0
+Recovery	ok	AtMostOnce	check	Backend="patchedJ"	81	0
+Recovery	ok	AtMostOnce	check	Backend="patchedQ"	188	0
+Recovery	ok	AtMostOnce	check	Backend="qFloor"	162	0
+Recovery	ok	AtMostOnce	check	Backend="qFree"	162	0
+Recovery	ok	Conserved	check	Backend="jdbc"	100	0
+Recovery	ok	Conserved	check	Backend="missingJ"	88	0
+Recovery	ok	Conserved	check	Backend="missingQ"	126	0
+Recovery	ok	Conserved	check	Backend="omitted"	109	0
+Recovery	ok	Conserved	check	Backend="patchedJ"	81	0
+Recovery	ok	Conserved	check	Backend="patchedQ"	188	0
+Recovery	ok	Conserved	check	Backend="qFloor"	162	0
+Recovery	ok	Conserved	check	Backend="qFree"	162	0
+Recovery	ok	FailClosed	check	Backend="missingJ"	88	0
+Recovery	ok	FailClosed	check	Backend="missingQ"	126	0
+Recovery	ok	Frame	check	Backend="jdbc"	100	0
+Recovery	ok	Frame	check	Backend="missingJ"	88	0
+Recovery	ok	Frame	check	Backend="missingQ"	126	0
+Recovery	ok	Frame	check	Backend="omitted"	109	0
+Recovery	ok	Frame	check	Backend="patchedJ"	81	0
+Recovery	ok	Frame	check	Backend="patchedQ"	188	0
+Recovery	ok	Frame	check	Backend="qFloor"	162	0
+Recovery	ok	Frame	check	Backend="qFree"	162	0
+Recovery	ok	Inverse	check	Backend="jdbc"	100	0
+Recovery	ok	Inverse	check	Backend="omitted"	109	0
+Recovery	ok	Inverse	check	Backend="patchedJ"	81	0
+Recovery	ok	Inverse	check	Backend="patchedQ"	188	0
+Recovery	ok	Inverse	check	Backend="qFloor"	162	0
+Recovery	ok	Inverse	check	Backend="qFree"	162	0
+Recovery	ok	NoCachedRefusal	witness	Backend="qFloor"	-	12
+Recovery	ok	NoError	witness	Backend="missingJ"	-	12
+Recovery	ok	NoError	witness	Backend="missingQ"	-	12
+Recovery	ok	NoFreshSuccess	witness	Backend="qFloor"	-	12
+Recovery	ok	NoRefusal	witness	Backend="jdbc"	-	12
+Recovery	ok	NoRefusal	witness	Backend="patchedJ"	-	12
+Recovery	ok	NoRefusal	witness	Backend="patchedQ"	-	12
+Recovery	ok	NoRefusal	witness	Backend="qFree"	-	12
+Recovery	ok	Nonnegative	check	Backend="jdbc"	100	0
+Recovery	ok	Nonnegative	check	Backend="qFree"	162	0
+Recovery	ok	Nonnegative	witness	Backend="omitted"	-	12
+Recovery	ok	Preserve	check	Backend="jdbc"	100	0
+Recovery	ok	Preserve	check	Backend="missingJ"	88	0
+Recovery	ok	Preserve	check	Backend="missingQ"	126	0
+Recovery	ok	Preserve	check	Backend="omitted"	109	0
+Recovery	ok	Preserve	check	Backend="patchedJ"	81	0
+Recovery	ok	Preserve	check	Backend="patchedQ"	188	0
+Recovery	ok	Preserve	check	Backend="qFloor"	162	0
+Recovery	ok	Preserve	check	Backend="qFree"	162	0
+Recovery	ok	Rows	check	Backend="jdbc"	100	0
+Recovery	ok	Rows	check	Backend="missingJ"	88	0
+Recovery	ok	Rows	check	Backend="missingQ"	126	0
+Recovery	ok	Rows	check	Backend="omitted"	109	0
+Recovery	ok	Rows	check	Backend="patchedJ"	81	0
+Recovery	ok	Rows	check	Backend="patchedQ"	188	0
+Recovery	ok	Rows	check	Backend="qFloor"	162	0
+Recovery	ok	Rows	check	Backend="qFree"	162	0
+Recovery	retry	Frame	mutant	Backend="jdbc"	-	12
+Recovery	snapshot	Preserve	mutant	Backend="jdbc"	-	12
+Recovery	unchecked	Inverse	mutant	Backend="jdbc"	-	12
+Recovery	unchecked	Inverse	mutant	Backend="qFloor"	-	12
+Recovery	unchecked	Inverse	mutant	Backend="qFree"	-	12
+Replay	byValue	Drift	mutant	-	-	12
+Replay	legacy	Same	witness	-	-	12
+Replay	ok	Drift	check	-	108	0
+Replay	ok	Once	check	-	108	0
+Replay	ok	Same	check	-	108	0
+Replay	reeval	Same	mutant	-	-	12
+Vote	debitOnly	Conserve	mutant	Case="unit" N=3	-	12
+Vote	different	Witness	mutant	Case="interval" N=3	-	12
+Vote	gap	Witness	mutant	Case="hole" N=3	-	12
+Vote	leak	Accounting	mutant	Case="unit" N=3	-	12
+Vote	mixed	Witness	mutant	Case="finance" N=3	-	12
+Vote	ok	Accounting	check	Case="book" N=3	2435	0
+Vote	ok	Accounting	check	Case="cancel" N=3	513	0
+Vote	ok	Accounting	check	Case="credit" N=3	220	0
+Vote	ok	Accounting	check	Case="finance" N=3	435	0
+Vote	ok	Accounting	check	Case="interval" N=3	162	0
+Vote	ok	Accounting	check	Case="mirror" N=3	220	0
+Vote	ok	Accounting	check	Case="split" N=3	13744	0
+Vote	ok	Accounting	check	Case="unit" N=2	1850	0
+Vote	ok	Accounting	check	Case="unit" N=3	8494	0
+Vote	ok	Accounting	check	Case="unit" N=4	88192	0
+Vote	ok	Agree	check	Case="book" N=3	2435	0
+Vote	ok	Agree	check	Case="cancel" N=3	513	0
+Vote	ok	Agree	check	Case="credit" N=3	220	0
+Vote	ok	Agree	check	Case="finance" N=3	435	0
+Vote	ok	Agree	check	Case="interval" N=3	162	0
+Vote	ok	Agree	check	Case="mirror" N=3	220	0
+Vote	ok	Agree	check	Case="split" N=3	13744	0
+Vote	ok	Agree	check	Case="unit" N=2	1850	0
+Vote	ok	Agree	check	Case="unit" N=3	8494	0
+Vote	ok	Agree	check	Case="unit" N=4	88192	0
+Vote	ok	Conserve	check	Case="book" N=3	2435	0
+Vote	ok	Conserve	check	Case="cancel" N=3	513	0
+Vote	ok	Conserve	check	Case="credit" N=3	220	0
+Vote	ok	Conserve	check	Case="finance" N=3	435	0
+Vote	ok	Conserve	check	Case="interval" N=3	162	0
+Vote	ok	Conserve	check	Case="mirror" N=3	220	0
+Vote	ok	Conserve	check	Case="split" N=3	13744	0
+Vote	ok	Conserve	check	Case="unit" N=2	1850	0
+Vote	ok	Conserve	check	Case="unit" N=3	8494	0
+Vote	ok	Conserve	check	Case="unit" N=4	88192	0
+Vote	ok	Local	check	Case="book" N=3	2435	0
+Vote	ok	Local	check	Case="cancel" N=3	513	0
+Vote	ok	Local	check	Case="credit" N=3	220	0
+Vote	ok	Local	check	Case="finance" N=3	435	0
+Vote	ok	Local	check	Case="interval" N=3	162	0
+Vote	ok	Local	check	Case="mirror" N=3	220	0
+Vote	ok	Local	check	Case="split" N=3	13744	0
+Vote	ok	Local	check	Case="unit" N=2	1850	0
+Vote	ok	Local	check	Case="unit" N=3	8494	0
+Vote	ok	Local	check	Case="unit" N=4	88192	0
+Vote	ok	NoCancel	check	Case="cancel" N=3	513	0
+Vote	ok	NoDirect	witness	Case="book" N=3	-	12
+Vote	ok	NoOverlap	witness	Case="book" N=3	-	12
+Vote	ok	NoThree	check	Case="unit" N=2	1850	0
+Vote	ok	NoThree	check	Case="unit" N=3	8494	0
+Vote	ok	NoThree	check	Case="unit" N=4	88192	0
+Vote	ok	NoVetoRetry	witness	Case="book" N=3	-	12
+Vote	ok	Registered	check	Case="book" N=3	2435	0
+Vote	ok	Registered	check	Case="cancel" N=3	513	0
+Vote	ok	Registered	check	Case="credit" N=3	220	0
+Vote	ok	Registered	check	Case="finance" N=3	435	0
+Vote	ok	Registered	check	Case="interval" N=3	162	0
+Vote	ok	Registered	check	Case="mirror" N=3	220	0
+Vote	ok	Registered	check	Case="split" N=3	13744	0
+Vote	ok	Registered	check	Case="unit" N=2	1850	0
+Vote	ok	Registered	check	Case="unit" N=3	8494	0
+Vote	ok	Registered	check	Case="unit" N=4	88192	0
+Vote	ok	Witness	check	Case="book" N=3	2435	0
+Vote	ok	Witness	check	Case="cancel" N=3	513	0
+Vote	ok	Witness	check	Case="credit" N=3	220	0
+Vote	ok	Witness	check	Case="finance" N=3	435	0
+Vote	ok	Witness	check	Case="interval" N=3	162	0
+Vote	ok	Witness	check	Case="mirror" N=3	220	0
+Vote	ok	Witness	check	Case="split" N=3	13744	0
+Vote	ok	Witness	check	Case="unit" N=2	1850	0
+Vote	ok	Witness	check	Case="unit" N=3	8494	0
+Vote	ok	Witness	check	Case="unit" N=4	88192	0
+Vote	outside	Witness	mutant	Case="credit" N=3	-	12
+Vote	outside	Witness	mutant	Case="mirror" N=3	-	12
+Vote	partial	Agree	mutant	Case="unit" N=3	-	12
+Vote	proposal	Accounting	mutant	Case="unit" N=3	-	12
+Vote	release	Witness	mutant	Case="finance" N=3	-	12
+Wallet	ok	Accounting	check	N=3 Case="book" First=1	19	0
+Wallet	ok	Accounting	check	N=3 Case="book" First=2	16	0
+Wallet	ok	Agree	check	N=3 Case="book" First=1	19	0
+Wallet	ok	Agree	check	N=3 Case="book" First=2	16	0
+Wallet	ok	Conserve	check	N=3 Case="book" First=1	19	0
+Wallet	ok	Conserve	check	N=3 Case="book" First=2	16	0
+Wallet	ok	Expected	check	N=3 Case="book" First=1	19	0
+Wallet	ok	Expected	check	N=3 Case="book" First=2	16	0
+Wallet	ok	Local	check	N=3 Case="book" First=1	19	0
+Wallet	ok	Local	check	N=3 Case="book" First=2	16	0
+Wallet	ok	NotReached	witness	N=3 Case="book" First=1	-	12
+Wallet	ok	NotReached	witness	N=3 Case="book" First=2	-	12
+Wallet	ok	Witness	check	N=3 Case="book" First=1	19	0
+Wallet	ok	Witness	check	N=3 Case="book" First=2	16	0

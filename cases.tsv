@@ -1,0 +1,255 @@
+module	fault	property	kind	constants
+Arrival	double	SumSet	mutant	N=3
+Arrival	dynamic	EqualSets	mutant	N=3
+Arrival	dynamic	SumSet	mutant	N=3
+Arrival	ok	ArrivalLegal	check	N=3
+Arrival	ok	EqualSets	check	N=3
+Arrival	ok	History	check	N=3
+Arrival	ok	MajoritySafe	witness	N=2
+Arrival	ok	MajoritySafe	witness	N=3
+Arrival	ok	Primary	check	N=3
+Arrival	ok	SumSet	check	N=3
+Arrival	skip	History	mutant	N=3
+Ballot	late	Example	mutant	N=4
+Ballot	ok	Example	check	N=4
+Ballot	ok	NoLate	check	N=2
+Ballot	ok	NoLate	check	N=3
+Ballot	ok	NoLate	check	N=4
+Ballot	ok	NoLate	check	N=5
+Ballot	ok	Stitch	check	N=3
+Ballot	ok	Stitch	check	N=4
+Ballot	ok	Stitch	check	N=5
+Ballot	ok	Two	check	N=2
+Ballot	ok	Unique	check	N=2
+Ballot	ok	Unique	check	N=3
+Ballot	ok	Unique	check	N=4
+Ballot	ok	Unique	check	N=5
+Central	cycle	NoCycle	mutant	Case="fixed"
+Central	early	CommitOrder	mutant	Case="sweep"
+Central	early	NoOverdraw	mutant	Case="fixed"
+Central	ok	CommitOrder	check	Case="fixed"
+Central	ok	CommitOrder	check	Case="read"
+Central	ok	CommitOrder	check	Case="sweep"
+Central	ok	Conserved	check	Case="fixed"
+Central	ok	Conserved	check	Case="read"
+Central	ok	Conserved	check	Case="sweep"
+Central	ok	NoCycle	check	Case="fixed"
+Central	ok	NoCycle	check	Case="read"
+Central	ok	NoCycle	check	Case="sweep"
+Central	ok	NoOverdraw	check	Case="fixed"
+Central	ok	NoOverdraw	check	Case="read"
+Central	ok	NoOverdraw	check	Case="sweep"
+Central	omit	CommitOrder	mutant	Case="read"
+Copies	cold	Survives	mutant	Mode="vote"
+Copies	ok	Both	check	Mode="disk"
+Copies	ok	Ready	check	Mode="disk"
+Copies	ok	Ready	check	Mode="primary"
+Copies	ok	Ready	check	Mode="vote"
+Copies	ok	Survives	check	Mode="disk"
+Copies	ok	Survives	check	Mode="primary"
+Copies	ok	Survives	check	Mode="vote"
+Copies	one	Both	mutant	Mode="disk"
+Copies	solo	Survives	mutant	Mode="primary"
+Copies	stale	Ready	mutant	Mode="primary"
+Copies	two	Survives	mutant	Mode="primary"
+Core	assign	Frame	mutant	-
+Core	cross	Groups	mutant	-
+Core	last	Bounds	mutant	-
+Core	missing	Sources	mutant	-
+Core	ok	AllDeclared	witness	-
+Core	ok	Bounds	check	-
+Core	ok	Frame	check	-
+Core	ok	Groups	check	-
+Core	ok	Semantics	check	-
+Core	ok	Sources	check	-
+Core	ok	SubmittedAll	witness	-
+Core	omitDebit	Bounds	mutant	-
+Core	perLeg	Semantics	mutant	-
+Core	prefix	Frame	mutant	-
+Core	sequential	Semantics	mutant	-
+Core	skipAlias	Semantics	mutant	-
+Core	torn	Groups	mutant	-
+Core	wrap	Groups	mutant	-
+Envelope	ok	Exact	check	-
+Envelope	omitUpper	Exact	mutant	-
+Interval	hole	Publish	mutant	-
+Interval	hole	Withdraw	mutant	-
+Interval	mixed	Publish	mutant	-
+Interval	mixed	Withdraw	mutant	-
+Interval	ok	Publish	check	-
+Interval	ok	Withdraw	check	-
+Interval	outside	Publish	mutant	-
+Interval	outside	Withdraw	mutant	-
+Keys	evict	Once	mutant	-
+Keys	lookupFirst	Priority	mutant	-
+Keys	ok	Once	check	-
+Keys	ok	Priority	check	-
+Keys	ok	Sum	check	-
+Limits	first	Intersect	mutant	-
+Limits	identity	Intersect	mutant	-
+Limits	ok	Intersect	check	-
+Recovery	blind	Rows	mutant	Backend="jdbc"
+Recovery	fresh	AtMostOnce	mutant	Backend="jdbc"
+Recovery	fresh	AtMostOnce	mutant	Backend="qFree"
+Recovery	local	Frame	mutant	Backend="jdbc"
+Recovery	ok	AtMostOnce	check	Backend="jdbc"
+Recovery	ok	AtMostOnce	check	Backend="missingJ"
+Recovery	ok	AtMostOnce	check	Backend="missingQ"
+Recovery	ok	AtMostOnce	check	Backend="omitted"
+Recovery	ok	AtMostOnce	check	Backend="patchedJ"
+Recovery	ok	AtMostOnce	check	Backend="patchedQ"
+Recovery	ok	AtMostOnce	check	Backend="qFloor"
+Recovery	ok	AtMostOnce	check	Backend="qFree"
+Recovery	ok	Conserved	check	Backend="jdbc"
+Recovery	ok	Conserved	check	Backend="missingJ"
+Recovery	ok	Conserved	check	Backend="missingQ"
+Recovery	ok	Conserved	check	Backend="omitted"
+Recovery	ok	Conserved	check	Backend="patchedJ"
+Recovery	ok	Conserved	check	Backend="patchedQ"
+Recovery	ok	Conserved	check	Backend="qFloor"
+Recovery	ok	Conserved	check	Backend="qFree"
+Recovery	ok	FailClosed	check	Backend="missingJ"
+Recovery	ok	FailClosed	check	Backend="missingQ"
+Recovery	ok	Frame	check	Backend="jdbc"
+Recovery	ok	Frame	check	Backend="missingJ"
+Recovery	ok	Frame	check	Backend="missingQ"
+Recovery	ok	Frame	check	Backend="omitted"
+Recovery	ok	Frame	check	Backend="patchedJ"
+Recovery	ok	Frame	check	Backend="patchedQ"
+Recovery	ok	Frame	check	Backend="qFloor"
+Recovery	ok	Frame	check	Backend="qFree"
+Recovery	ok	Inverse	check	Backend="jdbc"
+Recovery	ok	Inverse	check	Backend="omitted"
+Recovery	ok	Inverse	check	Backend="patchedJ"
+Recovery	ok	Inverse	check	Backend="patchedQ"
+Recovery	ok	Inverse	check	Backend="qFloor"
+Recovery	ok	Inverse	check	Backend="qFree"
+Recovery	ok	NoCachedRefusal	witness	Backend="qFloor"
+Recovery	ok	NoError	witness	Backend="missingJ"
+Recovery	ok	NoError	witness	Backend="missingQ"
+Recovery	ok	NoFreshSuccess	witness	Backend="qFloor"
+Recovery	ok	NoRefusal	witness	Backend="jdbc"
+Recovery	ok	NoRefusal	witness	Backend="patchedJ"
+Recovery	ok	NoRefusal	witness	Backend="patchedQ"
+Recovery	ok	NoRefusal	witness	Backend="qFree"
+Recovery	ok	Nonnegative	check	Backend="jdbc"
+Recovery	ok	Nonnegative	check	Backend="qFree"
+Recovery	ok	Nonnegative	witness	Backend="omitted"
+Recovery	ok	Preserve	check	Backend="jdbc"
+Recovery	ok	Preserve	check	Backend="missingJ"
+Recovery	ok	Preserve	check	Backend="missingQ"
+Recovery	ok	Preserve	check	Backend="omitted"
+Recovery	ok	Preserve	check	Backend="patchedJ"
+Recovery	ok	Preserve	check	Backend="patchedQ"
+Recovery	ok	Preserve	check	Backend="qFloor"
+Recovery	ok	Preserve	check	Backend="qFree"
+Recovery	ok	Rows	check	Backend="jdbc"
+Recovery	ok	Rows	check	Backend="missingJ"
+Recovery	ok	Rows	check	Backend="missingQ"
+Recovery	ok	Rows	check	Backend="omitted"
+Recovery	ok	Rows	check	Backend="patchedJ"
+Recovery	ok	Rows	check	Backend="patchedQ"
+Recovery	ok	Rows	check	Backend="qFloor"
+Recovery	ok	Rows	check	Backend="qFree"
+Recovery	retry	Frame	mutant	Backend="jdbc"
+Recovery	snapshot	Preserve	mutant	Backend="jdbc"
+Recovery	unchecked	Inverse	mutant	Backend="jdbc"
+Recovery	unchecked	Inverse	mutant	Backend="qFloor"
+Recovery	unchecked	Inverse	mutant	Backend="qFree"
+Replay	byValue	Drift	mutant	-
+Replay	legacy	Same	witness	-
+Replay	ok	Drift	check	-
+Replay	ok	Once	check	-
+Replay	ok	Same	check	-
+Replay	reeval	Same	mutant	-
+Vote	debitOnly	Conserve	mutant	Case="unit" N=3
+Vote	different	Witness	mutant	Case="interval" N=3
+Vote	gap	Witness	mutant	Case="hole" N=3
+Vote	leak	Accounting	mutant	Case="unit" N=3
+Vote	mixed	Witness	mutant	Case="finance" N=3
+Vote	ok	Accounting	check	Case="book" N=3
+Vote	ok	Accounting	check	Case="cancel" N=3
+Vote	ok	Accounting	check	Case="credit" N=3
+Vote	ok	Accounting	check	Case="finance" N=3
+Vote	ok	Accounting	check	Case="interval" N=3
+Vote	ok	Accounting	check	Case="mirror" N=3
+Vote	ok	Accounting	check	Case="split" N=3
+Vote	ok	Accounting	check	Case="unit" N=2
+Vote	ok	Accounting	check	Case="unit" N=3
+Vote	ok	Accounting	check	Case="unit" N=4
+Vote	ok	Agree	check	Case="book" N=3
+Vote	ok	Agree	check	Case="cancel" N=3
+Vote	ok	Agree	check	Case="credit" N=3
+Vote	ok	Agree	check	Case="finance" N=3
+Vote	ok	Agree	check	Case="interval" N=3
+Vote	ok	Agree	check	Case="mirror" N=3
+Vote	ok	Agree	check	Case="split" N=3
+Vote	ok	Agree	check	Case="unit" N=2
+Vote	ok	Agree	check	Case="unit" N=3
+Vote	ok	Agree	check	Case="unit" N=4
+Vote	ok	Conserve	check	Case="book" N=3
+Vote	ok	Conserve	check	Case="cancel" N=3
+Vote	ok	Conserve	check	Case="credit" N=3
+Vote	ok	Conserve	check	Case="finance" N=3
+Vote	ok	Conserve	check	Case="interval" N=3
+Vote	ok	Conserve	check	Case="mirror" N=3
+Vote	ok	Conserve	check	Case="split" N=3
+Vote	ok	Conserve	check	Case="unit" N=2
+Vote	ok	Conserve	check	Case="unit" N=3
+Vote	ok	Conserve	check	Case="unit" N=4
+Vote	ok	Local	check	Case="book" N=3
+Vote	ok	Local	check	Case="cancel" N=3
+Vote	ok	Local	check	Case="credit" N=3
+Vote	ok	Local	check	Case="finance" N=3
+Vote	ok	Local	check	Case="interval" N=3
+Vote	ok	Local	check	Case="mirror" N=3
+Vote	ok	Local	check	Case="split" N=3
+Vote	ok	Local	check	Case="unit" N=2
+Vote	ok	Local	check	Case="unit" N=3
+Vote	ok	Local	check	Case="unit" N=4
+Vote	ok	NoCancel	check	Case="cancel" N=3
+Vote	ok	NoDirect	witness	Case="book" N=3
+Vote	ok	NoOverlap	witness	Case="book" N=3
+Vote	ok	NoThree	check	Case="unit" N=2
+Vote	ok	NoThree	check	Case="unit" N=3
+Vote	ok	NoThree	check	Case="unit" N=4
+Vote	ok	NoVetoRetry	witness	Case="book" N=3
+Vote	ok	Registered	check	Case="book" N=3
+Vote	ok	Registered	check	Case="cancel" N=3
+Vote	ok	Registered	check	Case="credit" N=3
+Vote	ok	Registered	check	Case="finance" N=3
+Vote	ok	Registered	check	Case="interval" N=3
+Vote	ok	Registered	check	Case="mirror" N=3
+Vote	ok	Registered	check	Case="split" N=3
+Vote	ok	Registered	check	Case="unit" N=2
+Vote	ok	Registered	check	Case="unit" N=3
+Vote	ok	Registered	check	Case="unit" N=4
+Vote	ok	Witness	check	Case="book" N=3
+Vote	ok	Witness	check	Case="cancel" N=3
+Vote	ok	Witness	check	Case="credit" N=3
+Vote	ok	Witness	check	Case="finance" N=3
+Vote	ok	Witness	check	Case="interval" N=3
+Vote	ok	Witness	check	Case="mirror" N=3
+Vote	ok	Witness	check	Case="split" N=3
+Vote	ok	Witness	check	Case="unit" N=2
+Vote	ok	Witness	check	Case="unit" N=3
+Vote	ok	Witness	check	Case="unit" N=4
+Vote	outside	Witness	mutant	Case="credit" N=3
+Vote	outside	Witness	mutant	Case="mirror" N=3
+Vote	partial	Agree	mutant	Case="unit" N=3
+Vote	proposal	Accounting	mutant	Case="unit" N=3
+Vote	release	Witness	mutant	Case="finance" N=3
+Wallet	ok	Accounting	check	N=3 Case="book" First=1
+Wallet	ok	Accounting	check	N=3 Case="book" First=2
+Wallet	ok	Agree	check	N=3 Case="book" First=1
+Wallet	ok	Agree	check	N=3 Case="book" First=2
+Wallet	ok	Conserve	check	N=3 Case="book" First=1
+Wallet	ok	Conserve	check	N=3 Case="book" First=2
+Wallet	ok	Expected	check	N=3 Case="book" First=1
+Wallet	ok	Expected	check	N=3 Case="book" First=2
+Wallet	ok	Local	check	N=3 Case="book" First=1
+Wallet	ok	Local	check	N=3 Case="book" First=2
+Wallet	ok	NotReached	witness	N=3 Case="book" First=1
+Wallet	ok	NotReached	witness	N=3 Case="book" First=2
+Wallet	ok	Witness	check	N=3 Case="book" First=1
+Wallet	ok	Witness	check	N=3 Case="book" First=2
